@@ -13,7 +13,7 @@ UI tests for Amazon India using [Playwright](https://playwright.dev/) and the Pa
 1. **Clone the repository** and go to the project folder:
 
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/mrShafaque/amazon-playwright-assignment.git
    cd amazon-playwright-assignment
    ```
 
